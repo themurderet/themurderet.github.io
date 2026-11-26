@@ -22,8 +22,8 @@
   
   <!-- Next Show/Event Alert -->
 <div class="bg-white bg-opacity-20 backdrop-blur rounded-lg px-6 py-3 inline-block mb-8">
-  <p class="text-sm uppercase tracking-wide opacity-90 mb-1">Nov 25 · Floky la Loutre</p>
-  <p class="text-2xl font-bold">Winging It: Murderet & Friends: Open all day!</p>
+  <p id="next-show-when" class="text-sm uppercase tracking-wide opacity-90 mb-1">Next show</p>
+  <p id="next-show-title" class="text-2xl font-bold">See upcoming events below</p>
 </div>
 
   <div class="mt-8 w-3/4 md:w-1/2 mx-auto" style="max-width:700px;">
@@ -40,7 +40,7 @@
   <div class="flex flex-wrap justify-center gap-4 max-w-5xl mx-auto">
 
   <!-- Show 1 -->
-    <div class="show-card flex flex-col p-6 bg-white rounded-lg shadow hover:shadow-lg transition duration-300 w-full sm:w-72 border-2 border-red-500">
+    <div class="show-card flex flex-col p-6 bg-white rounded-lg shadow hover:shadow-lg transition duration-300 w-full sm:w-72" data-date="2026-11-25T20:00" data-banner="Winging It: Murderet &amp; Friends: Open all day!">
       <div>
         <p class="text-xs text-gray-500 uppercase tracking-wide mb-1">Floky la loutre</p>
         <p class="flex items-center font-semibold text-gray-600 mb-2">
@@ -61,7 +61,7 @@
     </div>
 
   <!-- Show 1 -->
-    <div class="show-card flex flex-col p-6 bg-white rounded-lg shadow hover:shadow-lg transition duration-300 w-full sm:w-72">
+    <div class="show-card flex flex-col p-6 bg-white rounded-lg shadow hover:shadow-lg transition duration-300 w-full sm:w-72" data-date="2027-01-17T18:00">
       <div>
         <p class="text-xs text-gray-500 uppercase tracking-wide mb-1">Impro Comedy Club</p>
         <p class="flex items-center font-semibold text-gray-600 mb-2">
@@ -82,7 +82,7 @@
     </div>
 
   <!-- Show 2 -->
-    <div class="show-card flex flex-col p-6 bg-white rounded-lg shadow hover:shadow-lg transition duration-300 w-full sm:w-72">
+    <div class="show-card flex flex-col p-6 bg-white rounded-lg shadow hover:shadow-lg transition duration-300 w-full sm:w-72" data-date="2027-05-27T20:00">
       <div>
         <p class="text-xs text-gray-500 uppercase tracking-wide mb-1">Impro Comedy Club</p>
         <p class="flex items-center font-semibold text-gray-600 mb-2">
@@ -111,8 +111,7 @@
 <!-- Formats Section -->
 <section id="formats" class="py-20 px-8">
   <h3 class="text-3xl font-bold text-center text-red-600 mb-4">Our Shows</h3>
-  <p class="text-center text-gray-600 mb-12 max-w-3xl mx-auto"> 
-   </p>
+  <p class="text-center text-gray-600 mb-12 max-w-3xl mx-auto">Every show is made up on the spot from your suggestions. Some nights follow a format, others are completely freeform.</p>
   <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
     
     <div class="format-card bg-white rounded-lg shadow-lg p-6 border-2 border-red-500">
@@ -153,7 +152,7 @@
         <span class="text-4xl mr-3">🐺</span>
         <h4 class="text-2xl font-bold">Werewolves</h4>
       </div>
-      <p class="text-gray-600">Combining improv with hidden identities and social deduction. Inspired by Werewolves: The Improve Show-cast (Sytse) & The Werewolves of Millers Hollow</p>
+      <p class="text-gray-600">Combining improv with hidden identities and social deduction. Inspired by Werewolves: The Improv Show-cast (Sytse) & The Werewolves of Millers Hollow</p>
     </div>
 
     <div class="format-card bg-gray-50 rounded-lg shadow-lg p-6 border-2 border-dashed border-gray-300">
@@ -176,6 +175,7 @@
 
 <!-- Scripts -->
 <script src="js/components.js"></script>
+<script src="js/events.js"></script>
 
 
 </body>
